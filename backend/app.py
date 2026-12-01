@@ -75,6 +75,8 @@ def create_app(db_path: Optional[str] = None) -> Flask:
     return app
 
 
+# Export Flask application for Vercel
+app = create_app()
+
 if __name__ == "__main__":
-    application = create_app()
-    application.run(host="127.0.0.1", port=5000, debug=True)
+    app.run(host="127.0.0.1", port=5000, debug=True)
